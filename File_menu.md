@@ -1,6 +1,6 @@
 # File menu
 
-## New
-### Image...
+## 1. New
+### 1.1. Image...
 
-## Open
+## 2. Open
