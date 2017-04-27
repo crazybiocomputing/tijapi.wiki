@@ -1,5 +1,5 @@
 # Home
-# Manual
-## File menu
+# [Manual](Manual)
+## [File menu](File)
 ### New 
 ### Open
