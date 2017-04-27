@@ -3,3 +3,7 @@
   - [File menu](File_menu)
     - New 
     - Open
+  - [Edit menu](Edit_menu)
+  - [Image menu](Image_menu)
+  - [Process menu](Process_menu)
+  - [Analyze menu](analyze_menu)
