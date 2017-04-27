@@ -1,5 +1,5 @@
 - Home
-- [Manual](Manual)
+- [User Manual](Manual)
   - [File menu](File_menu)
     - New 
     - Open
@@ -7,3 +7,4 @@
   - [Image menu](Image_menu)
   - [Process menu](Process_menu)
   - [Analyze menu](analyze_menu)
+- [Developer Manual](Developer)
